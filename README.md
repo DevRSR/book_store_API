@@ -10,19 +10,19 @@ To run this file required installation of the following libraries
 
 ## project snapshots
 #### all endpoints
-> ![book store endpoints](snapshots/Screenshot 2026-12-22 211741.png)
+![book store endpoints](snapshots/Screenshot1.png)
 
 #### root endpoint response
-![book store root endpoints](snapshots/Screenshot 2026-12-22 211810.png)
+![book store root endpoints](snapshots/Screenshot2.png)
 
 #### health status endpoint response
-![book store health status endpoints](snapshots/Screenshot 2026-12-22 211831.png)
+![book store health status endpoints](snapshots/Screenshot3.png)
 
 #### books endpoint response
-![book store books endpoints](snapshots/Screenshot 2026-12-22 211849.png)
+![book store books endpoints](snapshots/Screenshot4.png)
 
 #### book by book title endpoint with book not in store response
-![book store book endpoints with book not in store](snapshots/Screenshot 2026-12-22 211940.png)
+![book store book endpoints with book not in store](snapshots/Screenshot5.png)
 
 #### book by book title endpoint with book in store response
-![book store book endpoints with book in store](snapshots/Screenshot 2026-12-22 212019.png)
+![book store book endpoints with book in store](snapshots/Screenshot6.png)
