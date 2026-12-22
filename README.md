@@ -10,7 +10,7 @@ To run this file required installation of the following libraries
 
 ## project snapshots
 #### all endpoints
-![book store endpoints](snapshots/Screenshot 2026-12-22 211741.png)
+> ![book store endpoints](snapshots/Screenshot 2026-12-22 211741.png)
 
 #### root endpoint response
 ![book store root endpoints](snapshots/Screenshot 2026-12-22 211810.png)
